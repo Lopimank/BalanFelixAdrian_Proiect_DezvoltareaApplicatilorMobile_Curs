@@ -1,0 +1,94 @@
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.exe
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.deps.json
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.runtimeconfig.json
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.pdb
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.csproj.AssemblyReference.cache
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.AssemblyInfoInputs.cache
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.AssemblyInfo.cs
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.csproj.CoreCompileInputs.cache
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessA.7D92C7E1.Up2Date
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\refint\FitnessAppServer.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.pdb
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.genruntimeconfig.cache
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\obj\Debug\net9.0\ref\FitnessAppServer.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\Firebase.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\LiteDB.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Programare\Anul 2\Modul 2\Medii si instrumente de programare\Visual studio code\FitnessAppServer\bin\Debug\net9.0\System.Reactive.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.exe
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.deps.json
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.runtimeconfig.json
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\FitnessAppServer.pdb
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\Firebase.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\LiteDB.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\System.Reactive.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.csproj.AssemblyReference.cache
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.AssemblyInfoInputs.cache
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.AssemblyInfo.cs
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.csproj.CoreCompileInputs.cache
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessA.7D92C7E1.Up2Date
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\refint\FitnessAppServer.dll
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.pdb
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\FitnessAppServer.genruntimeconfig.cache
+C:\Users\Lopi\Desktop\FitnessAppServer\obj\Debug\net9.0\ref\FitnessAppServer.dll
